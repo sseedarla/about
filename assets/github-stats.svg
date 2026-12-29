@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="100%">
+  <rect width="900" height="190" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Left Panel: GitHub & QA Metrics -->
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Engineering &amp; Repository Snapshot</text>
+  <line x1="28" y1="46" x2="430" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+  <text x="28" y="76" font-family="ui-monospace, monospace" font-size="12" fill="#94A3B8">Public Repositories</text>
+  <text x="360" y="76" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#38BDF8">7 Repos</text>
+
+  <text x="28" y="104" font-family="ui-monospace, monospace" font-size="12" fill="#94A3B8">Core QA Experience</text>
+  <text x="360" y="104" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#34D399">6+ Years</text>
+
+  <text x="28" y="132" font-family="ui-monospace, monospace" font-size="12" fill="#94A3B8">Physical Device Matrix</text>
+  <text x="360" y="132" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#A78BFA">14+ Devices</text>
+
+  <text x="28" y="160" font-family="ui-monospace, monospace" font-size="12" fill="#94A3B8">TestRail Scenarios</text>
+  <text x="360" y="160" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#FBBF24">150+ Core</text>
+
+  <line x1="455" y1="22" x2="455" y2="168" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Right Panel: Top Languages -->
+  <text x="480" y="34" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Primary Stack Breakdown</text>
+  <line x1="480" y1="46" x2="872" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Progress Bar -->
+  <rect x="480" y="64" width="392" height="10" rx="5" fill="#1E293B"/>
+  <rect x="480" y="64" width="185" height="10" rx="5" fill="#F59E0B"/>
+  <rect x="665" y="64" width="95" height="10" fill="#3178C6"/>
+  <rect x="760" y="64" width="65" height="10" fill="#7F52FF"/>
+  <rect x="825" y="64" width="47" height="10" rx="5" fill="#34D399"/>
+
+  <circle cx="488" cy="100" r="5" fill="#F59E0B"/>
+  <text x="502" y="104" font-family="ui-monospace, monospace" font-size="12" fill="#CBD5E1">Java (Appium / Selenium / RestAssured)</text>
+
+  <circle cx="488" cy="126" r="5" fill="#3178C6"/>
+  <text x="502" y="130" font-family="ui-monospace, monospace" font-size="12" fill="#CBD5E1">TypeScript / JS (Playwright / Portfolio)</text>
+
+  <circle cx="488" cy="152" r="5" fill="#7F52FF"/>
+  <text x="502" y="156" font-family="ui-monospace, monospace" font-size="12" fill="#CBD5E1">Kotlin &amp; Shell (Mobile &amp; CI Scripting)</text>
+</svg>

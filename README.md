@@ -1,12 +1,17 @@
-# Sunil Seedarla
+![Sunil Seedarla Banner](./assets/hero-banner.svg)
 
-**Senior QA Engineer** · Mobile, Web, Healthcare ERP/RCM & AI-Native QA  
-Hyderabad, India · Open to Remote / Hybrid / Onsite · 15 Days Notice
+<p align="center">
+  <a href="https://www.linkedin.com/in/sunilsunils/"><img src="https://img.shields.io/badge/LinkedIn-sunilsunils-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:sunilseedarla@gmail.com"><img src="https://img.shields.io/badge/Email-sunilseedarla%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/sseedarla/Portfolio"><img src="https://img.shields.io/badge/Portfolio-sseedarla%2FPortfolio-0F766E?style=flat-square&logo=github&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/sseedarla/about/blob/main/SunilSeedarlaResume.pdf"><img src="https://img.shields.io/badge/Resume-Download_PDF-4F46E5?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sunilsunils-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sunilsunils/)
-[![Email](https://img.shields.io/badge/Email-sunilseedarla%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sunilseedarla@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-sseedarla%2FPortfolio-0F766E?style=flat-square&logo=github&logoColor=white)](https://github.com/sseedarla/Portfolio)
-[![Resume](https://img.shields.io/badge/Resume-Download_PDF-4F46E5?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://github.com/sseedarla/about/blob/main/SunilSeedarlaResume.pdf)
+---
+
+## Live QA Workbench
+
+![Live QA Workbench](./assets/qa-workbench.svg)
 
 ---
 
@@ -14,11 +19,7 @@ Hyderabad, India · Open to Remote / Hybrid / Onsite · 15 Days Notice
 
 Senior QA Engineer with **6+ years in software quality engineering** across high-scale consumer mobile apps (**Life360**, **Vida Health**) and US healthcare ERP/EHR platforms, backed by **4+ years in US medical billing & Revenue Cycle Management (RCM)**.
 
-I focus on **root-cause debugging over surface-level UI checks**—isolating failures across `adb logcat`, `Charles Proxy` HTTP traces, REST APIs, and analytics telemetry (`Amplitude`, `Statsig`, `LaunchDarkly`). Currently expanding into **Playwright (TypeScript)**, **prompt-driven test generation**, and **AI-native QA workflows**.
-
-| Software QA | Real-Device Lab | Test Coverage | Domain Expertise |
-| :--- | :--- | :--- | :--- |
-| **6+ Years** | **14+ Physical Devices** (iOS & Android) | **150+ Scenarios** in TestRail | **4+ Years** US Healthcare RCM & EHR |
+I focus on **root-cause debugging over surface-level UI checks**—isolating failures across `adb logcat`, `Charles Proxy` HTTP traces, REST APIs, and analytics telemetry (`Amplitude`, `Statsig`, `LaunchDarkly`). Currently advancing into **Playwright (TypeScript)**, **prompt-driven test generation**, and **AI-native QA workflows**.
 
 ---
 
@@ -35,9 +36,6 @@ I focus on **root-cause debugging over surface-level UI checks**—isolating fai
 - Built **Selenium (Java)** regression scripts for critical flows, reducing regression cycle time.
 - Served as **Scrum Master**, facilitating sprint ceremonies and collaborating directly with the client CTO and engineering leads.
 
-**Senior Associate / Team Leader** — *JSD Medical Business Management Services* (`Jul 2015 – Sep 2019`)
-- Directed US outpatient medical & dental RCM operations: patient registration, insurance eligibility, claims processing, AR reconciliation, and old-to-new EHR office data migrations.
-
 ---
 
 ## Technical Stack
@@ -50,20 +48,6 @@ I focus on **root-cause debugging over surface-level UI checks**—isolating fai
 | **CI/CD & Tracking** | Jenkins, Sauce Labs, GitHub Actions, AWS, TestRail, Jira, Confluence |
 | **Healthcare ERP / RCM** | Aprima, Athenahealth, HealthFusion, Patient Registration, Eligibility, Claims, Migrations |
 | **Languages & AI-Native** | Java, TypeScript, Kotlin, Bash, SQL, Prompt-Driven QA, QA Agents |
-
----
-
-## QA Release Pipeline
-
-```mermaid
-flowchart LR
-    A[PRD Review] --> B[Prompt Test Matrix]
-    B --> C[TestRail + Playwright / Appium]
-    C --> D[14+ Devices & Charles Proxy]
-    D --> E[Jenkins & Sauce Labs]
-    E --> F[LaunchDarkly & Amplitude]
-    F --> G[TestFlight / Play Beta]
-```
 
 ---
 
@@ -135,16 +119,9 @@ D/LocationWorker:  Job deferred — Doze mode active
 
 ---
 
-## GitHub Activity
+## Engineering & GitHub Snapshot
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sseedarla&show_icons=true&count_private=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sseedarla&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sseedarla/about/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</p>
+![Engineering & Repository Snapshot](./assets/github-stats.svg)
 
 ---
 

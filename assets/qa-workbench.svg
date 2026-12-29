@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="100%">
+  <rect width="900" height="210" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Window Controls -->
+  <circle cx="26" cy="22" r="5" fill="#EF4444"/>
+  <circle cx="44" cy="22" r="5" fill="#F59E0B"/>
+  <circle cx="62" cy="22" r="5" fill="#10B981"/>
+  <text x="84" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#94A3B8">LIVE QA WORKBENCH  —  CI / REAL-DEVICE / PROXY TRIAGE</text>
+  <line x1="0" y1="40" x2="900" y2="40" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Card 1: Jenkins CI -->
+  <rect x="20" y="56" width="272" height="134" rx="10" fill="#020617" stroke="#334155" stroke-width="1"/>
+  <text x="36" y="78" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#38BDF8">JENKINS + SAUCE LABS</text>
+  <circle cx="272" cy="74" r="4" fill="#34D399">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="36" y="102" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">Suite: Life360 + Vida Health</text>
+  <text x="36" y="122" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">Devices: 14 iOS &amp; Android</text>
+  <text x="36" y="142" font-family="ui-monospace, monospace" font-size="11" fill="#34D399">[PASS] 142/142 Scenarios</text>
+  <rect x="36" y="158" width="240" height="8" rx="4" fill="#1E293B"/>
+  <rect x="36" y="158" width="240" height="8" rx="4" fill="#10B981">
+    <animate attributeName="width" values="40;240;240" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Card 2: Charles Proxy & ADB -->
+  <rect x="314" y="56" width="272" height="134" rx="10" fill="#020617" stroke="#334155" stroke-width="1"/>
+  <text x="330" y="78" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#A78BFA">CHARLES PROXY &amp; ADB</text>
+  <circle cx="566" cy="74" r="4" fill="#A78BFA">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="330" y="102" font-family="ui-monospace, monospace" font-size="11" fill="#34D399">GET  /v3/safety/alerts   200 OK</text>
+  <text x="330" y="122" font-family="ui-monospace, monospace" font-size="11" fill="#F87171">POST /v1/claims/sync     500 BUG</text>
+  <text x="330" y="142" font-family="ui-monospace, monospace" font-size="11" fill="#34D399">GET  /v2/eligibility     200 OK</text>
+  <text x="330" y="166" font-family="ui-monospace, monospace" font-size="10.5" fill="#64748B">$ adb logcat | grep QA_TRACE</text>
+
+  <!-- Card 3: Playwright + AI-Native QA -->
+  <rect x="608" y="56" width="272" height="134" rx="10" fill="#020617" stroke="#334155" stroke-width="1"/>
+  <text x="624" y="78" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#34D399">AI-NATIVE QA &amp; BETA</text>
+  <circle cx="860" cy="74" r="4" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+  <text x="624" y="102" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">Playwright + TypeScript E2E</text>
+  <text x="624" y="122" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">Amplitude · Statsig · Braze</text>
+  <text x="624" y="142" font-family="ui-monospace, monospace" font-size="11" fill="#38BDF8">LaunchDarkly Flag: VERIFIED</text>
+  <text x="624" y="166" font-family="ui-monospace, monospace" font-size="10.5" fill="#34D399">TestFlight &amp; Play Beta: 100%</text>
+</svg>
