@@ -29,49 +29,6 @@
 
 ---
 
-## QA Arcade — Pac-Man Maze
-
-![Pac-Man Maze Game](./assets/pacman-maze.svg)
-
----
-
-## Interactive: Production Triage Mini-Game
-
-<details>
-<summary><b>Bug 01 · iOS In-App Purchase Succeeds, User Still Sees Free Tier</b></summary>
-
-```http
-POST /v2/iap/apple/verify   -->  200 OK { "status": "valid", "plan": "gold" }
-GET  /v1/user/entitlements  -->  200 OK { "tier": "free", "source": "cache" }
-```
-**Diagnosis:** Stale entitlement cache read before `LaunchDarkly` / backend sync completed. Force cache invalidation on IAP callback.
-
-</details>
-
-<details>
-<summary><b>Bug 02 · 12% of Healthcare Claims Rejected After EHR Office Migration</b></summary>
-
-```text
-Migration Audit:  Patients = 14,820 / 14,820 (100% match)
-Clearinghouse:    ERR_PAYER_ID_UNMAPPED on 12% of secondary claims
-```
-**Diagnosis:** Row-count parity missed unmapped payer IDs. Reconcile **payer IDs**, **eligibility**, and **AR balances** pre-UAT.
-
-</details>
-
-<details>
-<summary><b>Bug 03 · Android Location Alerts Stop Firing After 20 Minutes in Background</b></summary>
-
-```text
-$ adb logcat -v time | grep QA_TRACE
-W/ActivityManager: Stopping service due to app standby bucket (RESTRICTED)
-```
-**Diagnosis:** Android Doze / OEM battery throttling. Validate on physical devices with backgrounded state & network switching.
-
-</details>
-
----
-
 ## Featured Repositories
 
 | Repository | Stack | Focus |
@@ -88,3 +45,9 @@ W/ActivityManager: Stopping service due to app standby bucket (RESTRICTED)
 ## Engineering & GitHub Snapshot
 
 ![Engineering & Repository Snapshot](./assets/github-stats.svg)
+
+---
+
+## QA Arcade — Bug Blaster
+
+![QA Bug Blaster Arcade](./assets/qa-arcade.svg)
