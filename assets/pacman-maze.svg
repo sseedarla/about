@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 326" width="100%">
+  <defs>
+    <linearGradient id="mazeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Frame -->
+  <rect width="900" height="326" rx="14" fill="url(#mazeBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Arcade HUD -->
+  <text x="38" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#FACC15">1UP  QA-RUNNER</text>
+  <text x="370" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#38BDF8">HIGH SCORE  14,200</text>
+  <text x="720" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#34D399">BUGS: 0  ● LIVE</text>
+
+  <!-- Outer Maze Wall -->
+  <rect x="36" y="48" width="828" height="256" rx="10" fill="none" stroke="#2563EB" stroke-width="3" filter="url(#neonGlow)"/>
+
+  <!-- Inner Maze Walls (aligned to corridors: y=77, 178, 279 | x=64, 260, 380, 520, 640, 836) -->
+  <g fill="#0B132B" stroke="#3B82F6" stroke-width="2.5" rx="6">
+    <!-- Top Row Blocks -->
+    <rect x="92" y="102" width="140" height="50" rx="6"/>
+    <rect x="288" y="102" width="64" height="50" rx="6"/>
+    <rect x="408" y="102" width="84" height="50" rx="6"/>
+    <rect x="548" y="102" width="64" height="50" rx="6"/>
+    <rect x="668" y="102" width="140" height="50" rx="6"/>
+
+    <!-- Bottom Row Blocks -->
+    <rect x="92" y="204" width="140" height="50" rx="6"/>
+    <rect x="288" y="204" width="64" height="50" rx="6"/>
+    <rect x="408" y="204" width="84" height="50" rx="6"/>
+    <rect x="548" y="204" width="64" height="50" rx="6"/>
+    <rect x="668" y="204" width="140" height="50" rx="6"/>
+  </g>
+
+  <!-- Pellets along corridors -->
+  <g fill="#FDE68A" opacity="0.85">
+    <!-- Top corridor pellets -->
+    <circle cx="110" cy="77" r="3"/><circle cx="150" cy="77" r="3"/><circle cx="190" cy="77" r="3"/><circle cx="230" cy="77" r="3"/>
+    <circle cx="300" cy="77" r="3"/><circle cx="340" cy="77" r="3"/><circle cx="420" cy="77" r="3"/><circle cx="460" cy="77" r="3"/>
+    <circle cx="560" cy="77" r="3"/><circle cx="600" cy="77" r="3"/><circle cx="680" cy="77" r="3"/><circle cx="720" cy="77" r="3"/><circle cx="760" cy="77" r="3"/><circle cx="800" cy="77" r="3"/>
+    <!-- Middle corridor pellets -->
+    <circle cx="110" cy="178" r="3"/><circle cx="150" cy="178" r="3"/><circle cx="190" cy="178" r="3"/><circle cx="230" cy="178" r="3"/>
+    <circle cx="300" cy="178" r="3"/><circle cx="340" cy="178" r="3"/><circle cx="420" cy="178" r="3"/><circle cx="460" cy="178" r="3"/>
+    <circle cx="560" cy="178" r="3"/><circle cx="600" cy="178" r="3"/><circle cx="680" cy="178" r="3"/><circle cx="720" cy="178" r="3"/><circle cx="760" cy="178" r="3"/><circle cx="800" cy="178" r="3"/>
+    <!-- Bottom corridor pellets -->
+    <circle cx="110" cy="279" r="3"/><circle cx="150" cy="279" r="3"/><circle cx="190" cy="279" r="3"/><circle cx="230" cy="279" r="3"/>
+    <circle cx="300" cy="279" r="3"/><circle cx="340" cy="279" r="3"/><circle cx="420" cy="279" r="3"/><circle cx="460" cy="279" r="3"/>
+    <circle cx="560" cy="279" r="3"/><circle cx="600" cy="279" r="3"/><circle cx="680" cy="279" r="3"/><circle cx="720" cy="279" r="3"/><circle cx="760" cy="279" r="3"/><circle cx="800" cy="279" r="3"/>
+  </g>
+
+  <!-- Pulsing Power Pellets -->
+  <g fill="#FDE047">
+    <circle cx="64" cy="77" r="6.5"><animate attributeName="r" values="5;7.5;5" dur="0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="836" cy="77" r="6.5"><animate attributeName="r" values="5;7.5;5" dur="0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="64" cy="279" r="6.5"><animate attributeName="r" values="5;7.5;5" dur="0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="836" cy="279" r="6.5"><animate attributeName="r" values="5;7.5;5" dur="0.9s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- Pac-Man (animated chomp + maze traversal) -->
+  <g>
+    <path fill="#FACC15">
+      <animate attributeName="d"
+        values="M 0,0 L 12,-7 A 14,14 0 1,0 12,7 Z; M 0,0 L 14,-1 A 14,14 0 1,0 14,1 Z; M 0,0 L 12,-7 A 14,14 0 1,0 12,7 Z"
+        dur="0.32s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="2" cy="-7" r="2" fill="#0F172A"/>
+    <animateMotion
+      path="M 64 77 L 260 77 L 260 178 L 520 178 L 520 77 L 836 77 L 836 279 L 640 279 L 640 178 L 380 178 L 380 279 L 64 279 Z"
+      dur="14s" repeatCount="indefinite" rotate="auto"/>
+  </g>
+
+  <!-- Ghost 1: Blinky (Red) -->
+  <g>
+    <path d="M -12,12 L -12,-2 A 12,12 0 0,1 12,-2 L 12,12 L 6,7 L 0,12 L -6,7 Z" fill="#EF4444"/>
+    <circle cx="-4" cy="-3" r="3" fill="#FFFFFF"/><circle cx="4" cy="-3" r="3" fill="#FFFFFF"/>
+    <circle cx="-3" cy="-3" r="1.5" fill="#1E3A8A"/><circle cx="5" cy="-3" r="1.5" fill="#1E3A8A"/>
+    <animateMotion
+      path="M 64 77 L 260 77 L 260 178 L 520 178 L 520 77 L 836 77 L 836 279 L 640 279 L 640 178 L 380 178 L 380 279 L 64 279 Z"
+      dur="14s" begin="-2.2s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Ghost 2: Inky (Cyan) -->
+  <g>
+    <path d="M -12,12 L -12,-2 A 12,12 0 0,1 12,-2 L 12,12 L 6,7 L 0,12 L -6,7 Z" fill="#22D3EE"/>
+    <circle cx="-4" cy="-3" r="3" fill="#FFFFFF"/><circle cx="4" cy="-3" r="3" fill="#FFFFFF"/>
+    <circle cx="-5" cy="-3" r="1.5" fill="#1E3A8A"/><circle cx="3" cy="-3" r="1.5" fill="#1E3A8A"/>
+    <animateMotion
+      path="M 520 178 L 836 178 L 836 77 L 640 77 L 640 279 L 520 279 Z"
+      dur="10s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Ghost 3: Pinky (Pink) -->
+  <g>
+    <path d="M -12,12 L -12,-2 A 12,12 0 0,1 12,-2 L 12,12 L 6,7 L 0,12 L -6,7 Z" fill="#F472B6"/>
+    <circle cx="-4" cy="-3" r="3" fill="#FFFFFF"/><circle cx="4" cy="-3" r="3" fill="#FFFFFF"/>
+    <circle cx="-3" cy="-3" r="1.5" fill="#1E3A8A"/><circle cx="5" cy="-3" r="1.5" fill="#1E3A8A"/>
+    <animateMotion
+      path="M 64 178 L 380 178 L 380 77 L 260 77 L 260 279 L 64 279 Z"
+      dur="9s" repeatCount="indefinite"/>
+  </g>
+</svg>

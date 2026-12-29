@@ -23,6 +23,12 @@
 
 ---
 
+## QA Arcade — Pac-Man Maze
+
+![Pac-Man Maze Game](./assets/pacman-maze.svg)
+
+---
+
 ## Interactive: Production Triage Mini-Game
 
 Inspect the production trace, pick the root cause, and click to reveal the diagnosis.
