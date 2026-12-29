@@ -14,6 +14,22 @@
 
 ---
 
+## Engineering Impact
+
+| Domain | Challenge & Approach | Measurable Outcome |
+| :--- | :--- | :--- |
+| **Consumer Mobile (Life360 & Vida Health)** | Combined 14+ physical iOS/Android device testing, Charles Proxy API inspection, LaunchDarkly flags, and Amplitude/Statsig event verification | Reduced post-release defects & supported a **5-month idea-to-rollout** release |
+| **Healthcare ERP & EHR Integrity** | Applied deep US RCM & billing domain knowledge to validate patient registration, eligibility, claims, and legacy-to-new office migrations (`Aprima`, `Athenahealth`, `HealthFusion`) | Early detection of critical workflow defects & high client trust during UAT |
+| **Automation & Agile Velocity** | Built Selenium & Appium (Java) regression suites for critical user journeys while aligning directly with engineering and executive stakeholders | Shortened regression cycles & enabled predictable sprint releases |
+
+---
+
+## Quality Engineering Workflow
+
+![End-to-End Quality Engineering Workflow](./assets/qa-architecture.svg)
+
+---
+
 ## Tools & Capabilities
 
 | Tool | Category | Usage |
@@ -37,7 +53,7 @@
 | [**AppiumFrameworkCloud**](https://github.com/sseedarla/AppiumFrameworkCloud) | ![Java](https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=ED8B00) ![Appium](https://img.shields.io/badge/Appium-0F172A?style=flat-square&logo=appium&logoColor=38BDF8) | Cloud-ready mobile test automation framework |
 | [**RestAssured**](https://github.com/sseedarla/RestAssured) | ![Java](https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=ED8B00) ![RestAssured](https://img.shields.io/badge/RestAssured-0F172A?style=flat-square&logo=postman&logoColor=34D399) | REST API automation & response schema validation |
 | [**appium**](https://github.com/sseedarla/appium) | ![Java](https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=ED8B00) ![Appium](https://img.shields.io/badge/Appium-0F172A?style=flat-square&logo=appium&logoColor=38BDF8) | Mobile UI automation scripts & reusable helpers |
-| [**Kotlin**](https://github.com/sseedarla/Kotlin) | ![Kotlin](https://img.shields.io/badge/Kotlin-0F172A?style=flat-square&logo=kotlin&logoColor=7F52FF) | Android & mobile automation exploration in Kotlin |
+| [**Kotlin**](https://img.shields.io/badge/Kotlin-0F172A?style=flat-square&logo=kotlin&logoColor=7F52FF) | ![Kotlin](https://img.shields.io/badge/Kotlin-0F172A?style=flat-square&logo=kotlin&logoColor=7F52FF) | Android & mobile automation exploration in Kotlin |
 | [**shell**](https://github.com/sseedarla/shell) | ![Bash](https://img.shields.io/badge/Bash-0F172A?style=flat-square&logo=gnu-bash&logoColor=4EAA25) | CLI utilities & environment automation scripts |
 
 ---
@@ -48,6 +64,8 @@
 
 ---
 
-## QA Arcade — Bug Blaster
+## How I Work With Engineering Teams
 
-![QA Bug Blaster Arcade](./assets/qa-arcade.svg)
+- **Shift-Left Questioning:** Challenges ambiguous requirements early and anticipates real-world failure conditions before code ships.
+- **Root-Cause Discipline:** Isolates defects beyond UI symptoms using device logs, Charles Proxy network traffic, API payloads, and analytics events.
+- **Cross-Functional Clarity:** Bridges engineering, product, design, and leadership with reproducible evidence and clear release risk summaries.
