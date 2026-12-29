@@ -1,10 +1,9 @@
 ![Sunil Seedarla Banner](./assets/hero-banner.svg)
 
 <p align="center">
+  <a href="https://github.com/sseedarla/Portfolio"><img src="https://img.shields.io/badge/Portfolio-sseedarla%2FPortfolio-0F766E?style=flat-square&logo=github&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sunilsunils/"><img src="https://img.shields.io/badge/LinkedIn-sunilsunils-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:sunilseedarla@gmail.com"><img src="https://img.shields.io/badge/Email-sunilseedarla%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/sseedarla/Portfolio"><img src="https://img.shields.io/badge/Portfolio-sseedarla%2FPortfolio-0F766E?style=flat-square&logo=github&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/sseedarla/about/blob/main/SunilSeedarlaResume.pdf"><img src="https://img.shields.io/badge/Resume-Download_PDF-4F46E5?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
 </p>
 
 ---
@@ -15,39 +14,12 @@
 
 ---
 
-## Overview
+## What I Build & Focus On
 
-Senior QA Engineer with **6+ years in software quality engineering** across high-scale consumer mobile apps (**Life360**, **Vida Health**) and US healthcare ERP/EHR platforms, backed by **4+ years in US medical billing & Revenue Cycle Management (RCM)**.
-
-I focus on **root-cause debugging over surface-level UI checks**—isolating failures across `adb logcat`, `Charles Proxy` HTTP traces, REST APIs, and analytics telemetry (`Amplitude`, `Statsig`, `LaunchDarkly`). Currently advancing into **Playwright (TypeScript)**, **prompt-driven test generation**, and **AI-native QA workflows**.
-
----
-
-## Experience
-
-**Sr Software Test Engineer L2** — *Life360 & Vida Health* (`Apr 2022 – Sep 2025` · Remote)
-- Authored and executed **150+ TestRail scenarios** across location tracking, safety alerts, messaging, accounts, and subscriptions.
-- Tested across **14+ physical iOS & Android devices** under poor connectivity and offline transitions; led **TestFlight** and **Google Play Beta** rollouts.
-- Validated in-app purchases & renewals (**Apple Sandbox**, **Google Play Billing**), event tracking (**Amplitude**, **Statsig**), engagement (**Braze**), and feature flags (**LaunchDarkly**).
-- Isolated root causes with **Charles Proxy**, **ADB/Logcat**, and **Postman**; maintained **Appium (Java)** regression suites on **Jenkins** and **Sauce Labs**, supporting a **5-month idea-to-rollout** release.
-
-**Software Test Engineer L1 & Scrum Master** — *TechO2* (`Jun 2019 – Mar 2022` · Hyderabad)
-- Led manual, workflow, and UAT testing for US healthcare ERP/EHR platforms (**Aprima**, **Athenahealth**, **HealthFusion**), **REEL LMS**, e-commerce payments, and medical exam portals.
-- Built **Selenium (Java)** regression scripts for critical flows, reducing regression cycle time.
-- Served as **Scrum Master**, facilitating sprint ceremonies and collaborating directly with the client CTO and engineering leads.
-
----
-
-## Technical Stack
-
-| Area | Tools & Technologies |
-| :--- | :--- |
-| **Automation & API** | Playwright (TypeScript), Appium (Java), Selenium (Java), TestNG, RestAssured, Postman, JMeter |
-| **Mobile & Debugging** | iOS (TestFlight, Apple Sandbox), Android (ADB, Logcat, Play Beta), Charles Proxy |
-| **Telemetry & Flags** | Amplitude, Statsig, Braze, LaunchDarkly, Firebase |
-| **CI/CD & Tracking** | Jenkins, Sauce Labs, GitHub Actions, AWS, TestRail, Jira, Confluence |
-| **Healthcare ERP / RCM** | Aprima, Athenahealth, HealthFusion, Patient Registration, Eligibility, Claims, Migrations |
-| **Languages & AI-Native** | Java, TypeScript, Kotlin, Bash, SQL, Prompt-Driven QA, QA Agents |
+- **Mobile & Real-Device Engineering:** Testing high-scale iOS & Android apps across **14+ physical devices**—network switching, offline states, TestFlight/Play Beta, and in-app purchase flows.
+- **Root-Cause Debugging:** Tracing failures beyond the UI using **Charles Proxy**, **ADB / Android Logcat**, **Postman**, and telemetry (`Amplitude`, `Statsig`, `LaunchDarkly`, `Braze`).
+- **Automation & AI-Native QA:** Building **Playwright (TypeScript)**, **Appium (Java)**, **Selenium**, and **RestAssured** suites alongside prompt-driven test generation and QA agents.
+- **Healthcare ERP & Data Integrity:** Validating complex clinical, billing, and EHR migration workflows (`Aprima`, `Athenahealth`, `HealthFusion`).
 
 ---
 
@@ -100,7 +72,7 @@ D/LocationWorker:  Job deferred — Doze mode active
 - **B)** Testing on a physical Android 14 device under battery optimization & network switching
 - **C)** Clearing app data before login
 
-**Diagnosis — B:** Emulators rarely surface OEM battery throttling or Doze restrictions. Real-device testing with backgrounded app state, `adb logcat`, and network transitions is essential for location-based apps like Life360.
+**Diagnosis — B:** Emulators rarely surface OEM battery throttling or Doze restrictions. Real-device testing with backgrounded app state, `adb logcat`, and network transitions is essential for location-based apps.
 
 </details>
 
@@ -119,10 +91,17 @@ D/LocationWorker:  Job deferred — Doze mode active
 
 ---
 
-## Engineering & GitHub Snapshot
+## Core Stack
 
-![Engineering & Repository Snapshot](./assets/github-stats.svg)
+| Area | Tools & Technologies |
+| :--- | :--- |
+| **Automation & API** | Playwright (TypeScript), Appium (Java), Selenium (Java), TestNG, RestAssured, Postman, JMeter |
+| **Mobile & Debugging** | iOS (TestFlight, Apple Sandbox), Android (ADB, Logcat, Play Beta), Charles Proxy |
+| **Telemetry & CI/CD** | Amplitude, Statsig, Braze, LaunchDarkly, Firebase, Jenkins, Sauce Labs, GitHub Actions, AWS |
+| **Languages & AI** | Java, TypeScript, Kotlin, Bash, SQL, Prompt-Driven QA, QA Agents |
 
 ---
 
-[sunilseedarla@gmail.com](mailto:sunilseedarla@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sunilsunils/) · [Portfolio](https://github.com/sseedarla/Portfolio)
+## Engineering & GitHub Snapshot
+
+![Engineering & Repository Snapshot](./assets/github-stats.svg)
