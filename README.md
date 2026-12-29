@@ -28,6 +28,14 @@
 
 ![End-to-End Quality Engineering Workflow](./assets/qa-architecture.svg)
 
+| Pipeline Stage | Gate & Trigger | Engineering Execution |
+| :--- | :--- | :--- |
+| **1. Shift-Left & Design** | `PRD / Spec Freeze` | Risk-based test matrix, prompt-driven scenario generation & **TestRail** coverage |
+| **2. Automated Suites** | `PR / Nightly Build` | **Playwright (TS)**, **Appium / Selenium (Java)** & **RestAssured** API schema checks |
+| **3. CI & Device Matrix** | `Jenkins / GitHub Actions` | Parallel runs on **Sauce Labs** + **14+ physical iOS & Android** devices (offline/network QA) |
+| **4. Triage & Telemetry** | `Build Verification` | **Charles Proxy**, **ADB/Logcat**, **Apple Sandbox**, **Amplitude** & **Statsig** event audits |
+| **5. Staged Release** | `Release Sign-Off` | **LaunchDarkly** flag checks, **Braze** flows, **TestFlight** & **Google Play Beta** rollouts |
+
 ---
 
 ## Tools & Capabilities
