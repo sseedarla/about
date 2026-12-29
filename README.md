@@ -14,12 +14,18 @@
 
 ---
 
-## What I Build & Focus On
+## Tools & Capabilities
 
-- **Mobile & Real-Device Engineering:** Testing high-scale iOS & Android apps across **14+ physical devices**—network switching, offline states, TestFlight/Play Beta, and in-app purchase flows.
-- **Root-Cause Debugging:** Tracing failures beyond the UI using **Charles Proxy**, **ADB / Android Logcat**, **Postman**, and telemetry (`Amplitude`, `Statsig`, `LaunchDarkly`, `Braze`).
-- **Automation & AI-Native QA:** Building **Playwright (TypeScript)**, **Appium (Java)**, **Selenium**, and **RestAssured** suites alongside prompt-driven test generation and QA agents.
-- **Healthcare ERP & Data Integrity:** Validating complex clinical, billing, and EHR migration workflows (`Aprima`, `Athenahealth`, `HealthFusion`).
+| Tool | Category | Usage |
+| :--- | :--- | :--- |
+| ![Playwright](https://img.shields.io/badge/Playwright-0F172A?style=flat-square&logo=playwright&logoColor=2EAD33) ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6) | Web E2E | Modern cross-browser automation & AI-assisted test suites |
+| ![Appium](https://img.shields.io/badge/Appium-0F172A?style=flat-square&logo=appium&logoColor=38BDF8) ![Selenium](https://img.shields.io/badge/Selenium-0F172A?style=flat-square&logo=selenium&logoColor=43B02A) ![Java](https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=ED8B00) | Mobile & Web | Regression frameworks with TestNG for iOS, Android & web |
+| ![RestAssured](https://img.shields.io/badge/RestAssured-0F172A?style=flat-square&logo=openjdk&logoColor=34D399) ![Postman](https://img.shields.io/badge/Postman-0F172A?style=flat-square&logo=postman&logoColor=FF6C37) ![JMeter](https://img.shields.io/badge/JMeter-0F172A?style=flat-square&logo=apachejmeter&logoColor=D22128) | API & Load | REST schema validation, backend verification & load basics |
+| ![iOS](https://img.shields.io/badge/iOS-0F172A?style=flat-square&logo=apple&logoColor=FFFFFF) ![Android](https://img.shields.io/badge/Android_ADB-0F172A?style=flat-square&logo=android&logoColor=3DDC84) ![Charles](https://img.shields.io/badge/Charles_Proxy-0F172A?style=flat-square&logo=wireshark&logoColor=38BDF8) | Device & Proxy | 14+ physical devices, Logcat, HTTP/HTTPS triage & IAP Sandbox |
+| ![Amplitude](https://img.shields.io/badge/Amplitude-0F172A?style=flat-square&logo=googleanalytics&logoColor=3B82F6) ![LaunchDarkly](https://img.shields.io/badge/LaunchDarkly-0F172A?style=flat-square&logo=launchdarkly&logoColor=36D8B1) ![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=flat-square&logo=firebase&logoColor=FFCA28) | Telemetry & Flags | Event tracking, Statsig, Braze & staged feature flag rollouts |
+| ![Jenkins](https://img.shields.io/badge/Jenkins-0F172A?style=flat-square&logo=jenkins&logoColor=D24939) ![Sauce Labs](https://img.shields.io/badge/Sauce_Labs-0F172A?style=flat-square&logo=saucelabs&logoColor=E2231A) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0F172A?style=flat-square&logo=githubactions&logoColor=2088FF) | CI/CD | Automated pipeline triggers & real-device cloud execution |
+| ![Kotlin](https://img.shields.io/badge/Kotlin-0F172A?style=flat-square&logo=kotlin&logoColor=7F52FF) ![Bash](https://img.shields.io/badge/Bash-0F172A?style=flat-square&logo=gnu-bash&logoColor=4EAA25) ![AI Agents](https://img.shields.io/badge/AI_QA_Agents-0F172A?style=flat-square&logo=openai&logoColor=34D399) | Scripting & AI | CLI automation, prompt-driven test design & QA agents |
+| ![TestRail](https://img.shields.io/badge/TestRail-0F172A?style=flat-square&logo=testrail&logoColor=65C179) ![Jira](https://img.shields.io/badge/Jira-0F172A?style=flat-square&logo=jira&logoColor=2684FF) ![Confluence](https://img.shields.io/badge/Confluence-0F172A?style=flat-square&logo=confluence&logoColor=2684FF) | QA Ops | 150+ TestRail scenarios, defect triage & Healthcare EHR/RCM |
 
 ---
 
@@ -31,8 +37,6 @@
 
 ## Interactive: Production Triage Mini-Game
 
-Inspect the production trace, pick the root cause, and click to reveal the diagnosis.
-
 <details>
 <summary><b>Bug 01 · iOS In-App Purchase Succeeds, User Still Sees Free Tier</b></summary>
 
@@ -40,12 +44,7 @@ Inspect the production trace, pick the root cause, and click to reveal the diagn
 POST /v2/iap/apple/verify   -->  200 OK { "status": "valid", "plan": "gold" }
 GET  /v1/user/entitlements  -->  200 OK { "tier": "free", "source": "cache" }
 ```
-
-- **A)** Apple Sandbox charged the wrong card
-- **B)** Client read stale entitlement cache before `LaunchDarkly` / backend entitlement sync completed
-- **C)** The iOS device ran out of storage
-
-**Diagnosis — B:** Receipt verification succeeded, but `/v1/user/entitlements` served a cached `free` state before the async entitlement sync or feature flag refresh completed. Force cache invalidation on the IAP callback and verify the `Amplitude` `subscription_activated` event fires only after state updates.
+**Diagnosis:** Stale entitlement cache read before `LaunchDarkly` / backend sync completed. Force cache invalidation on IAP callback.
 
 </details>
 
@@ -56,12 +55,7 @@ GET  /v1/user/entitlements  -->  200 OK { "tier": "free", "source": "cache" }
 Migration Audit:  Patients = 14,820 / 14,820 (100% match)
 Clearinghouse:    ERR_PAYER_ID_UNMAPPED on 12% of secondary claims
 ```
-
-- **A)** Patient counts matched, but payer IDs and secondary eligibility mappings were not reconciled
-- **B)** The clearinghouse server was down
-- **C)** Front-desk browsers needed a hard refresh
-
-**Diagnosis — A:** Row-count parity on patient demographics hides relational mapping bugs. Reconciling **payer IDs**, **eligibility rules**, and **AR balances** between the legacy EHR (`Aprima`) and target platform (`Athenahealth`) catches this before live billing.
+**Diagnosis:** Row-count parity missed unmapped payer IDs. Reconcile **payer IDs**, **eligibility**, and **AR balances** pre-UAT.
 
 </details>
 
@@ -71,14 +65,8 @@ Clearinghouse:    ERR_PAYER_ID_UNMAPPED on 12% of secondary claims
 ```text
 $ adb logcat -v time | grep QA_TRACE
 W/ActivityManager: Stopping service due to app standby bucket (RESTRICTED)
-D/LocationWorker:  Job deferred — Doze mode active
 ```
-
-- **A)** Running an emulator with `Stay Awake` enabled
-- **B)** Testing on a physical Android 14 device under battery optimization & network switching
-- **C)** Clearing app data before login
-
-**Diagnosis — B:** Emulators rarely surface OEM battery throttling or Doze restrictions. Real-device testing with backgrounded app state, `adb logcat`, and network transitions is essential for location-based apps.
+**Diagnosis:** Android Doze / OEM battery throttling. Validate on physical devices with backgrounded state & network switching.
 
 </details>
 
@@ -86,25 +74,14 @@ D/LocationWorker:  Job deferred — Doze mode active
 
 ## Featured Repositories
 
-| Repository | Stack | Description |
+| Repository | Stack | Focus |
 | :--- | :--- | :--- |
-| [**Portfolio**](https://github.com/sseedarla/Portfolio) | `HTML / CSS / JS` | Interactive QA portfolio with workbench simulations & case studies |
-| [**AppiumFrameworkCloud**](https://github.com/sseedarla/AppiumFrameworkCloud) | `Java / Appium` | Cloud-ready mobile test automation framework |
-| [**RestAssured**](https://github.com/sseedarla/RestAssured) | `Java / RestAssured` | REST API automation & response schema validation |
-| [**appium**](https://github.com/sseedarla/appium) | `Java / Appium` | Mobile UI automation scripts & helper utilities |
-| [**Kotlin**](https://github.com/sseedarla/Kotlin) | `Kotlin` | Kotlin practice & mobile automation exploration |
-| [**shell**](https://github.com/sseedarla/shell) | `Shell` | CLI & environment automation helpers |
-
----
-
-## Core Stack
-
-| Area | Tools & Technologies |
-| :--- | :--- |
-| **Automation & API** | Playwright (TypeScript), Appium (Java), Selenium (Java), TestNG, RestAssured, Postman, JMeter |
-| **Mobile & Debugging** | iOS (TestFlight, Apple Sandbox), Android (ADB, Logcat, Play Beta), Charles Proxy |
-| **Telemetry & CI/CD** | Amplitude, Statsig, Braze, LaunchDarkly, Firebase, Jenkins, Sauce Labs, GitHub Actions, AWS |
-| **Languages & AI** | Java, TypeScript, Kotlin, Bash, SQL, Prompt-Driven QA, QA Agents |
+| [**Portfolio**](https://github.com/sseedarla/Portfolio) | `HTML / CSS / JS` | Interactive QA portfolio & case studies |
+| [**AppiumFrameworkCloud**](https://github.com/sseedarla/AppiumFrameworkCloud) | `Java / Appium` | Cloud-ready mobile automation framework |
+| [**RestAssured**](https://github.com/sseedarla/RestAssured) | `Java / RestAssured` | REST API automation & schema validation |
+| [**appium**](https://github.com/sseedarla/appium) | `Java / Appium` | Mobile UI automation scripts |
+| [**Kotlin**](https://github.com/sseedarla/Kotlin) | `Kotlin` | Mobile automation exploration |
+| [**shell**](https://github.com/sseedarla/shell) | `Shell` | CLI & environment helpers |
 
 ---
 
