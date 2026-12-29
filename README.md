@@ -76,12 +76,12 @@ W/ActivityManager: Stopping service due to app standby bucket (RESTRICTED)
 
 | Repository | Stack | Focus |
 | :--- | :--- | :--- |
-| [**Portfolio**](https://github.com/sseedarla/Portfolio) | `HTML / CSS / JS` | Interactive QA portfolio & case studies |
-| [**AppiumFrameworkCloud**](https://github.com/sseedarla/AppiumFrameworkCloud) | `Java / Appium` | Cloud-ready mobile automation framework |
-| [**RestAssured**](https://github.com/sseedarla/RestAssured) | `Java / RestAssured` | REST API automation & schema validation |
-| [**appium**](https://github.com/sseedarla/appium) | `Java / Appium` | Mobile UI automation scripts |
-| [**Kotlin**](https://github.com/sseedarla/Kotlin) | `Kotlin` | Mobile automation exploration |
-| [**shell**](https://github.com/sseedarla/shell) | `Shell` | CLI & environment helpers |
+| [**Portfolio**](https://github.com/sseedarla/Portfolio) | ![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=1572B6) ![JS](https://img.shields.io/badge/JS-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E) | Interactive QA portfolio, live workbench & case studies |
+| [**AppiumFrameworkCloud**](https://github.com/sseedarla/AppiumFrameworkCloud) | ![Java](https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=ED8B00) ![Appium](https://img.shields.io/badge/Appium-0F172A?style=flat-square&logo=appium&logoColor=38BDF8) | Cloud-ready mobile test automation framework |
+| [**RestAssured**](https://github.com/sseedarla/RestAssured) | ![Java](https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=ED8B00) ![RestAssured](https://img.shields.io/badge/RestAssured-0F172A?style=flat-square&logo=postman&logoColor=34D399) | REST API automation & response schema validation |
+| [**appium**](https://github.com/sseedarla/appium) | ![Java](https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=ED8B00) ![Appium](https://img.shields.io/badge/Appium-0F172A?style=flat-square&logo=appium&logoColor=38BDF8) | Mobile UI automation scripts & reusable helpers |
+| [**Kotlin**](https://github.com/sseedarla/Kotlin) | ![Kotlin](https://img.shields.io/badge/Kotlin-0F172A?style=flat-square&logo=kotlin&logoColor=7F52FF) | Android & mobile automation exploration in Kotlin |
+| [**shell**](https://github.com/sseedarla/shell) | ![Bash](https://img.shields.io/badge/Bash-0F172A?style=flat-square&logo=gnu-bash&logoColor=4EAA25) | CLI utilities & environment automation scripts |
 
 ---
 
