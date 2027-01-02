@@ -1,4 +1,4 @@
-![Sunil Seedarla Banner](./assets/hero-banner.svg)
+![Sunil  Banner](./assets/hero-banner.svg)
 
 <p align="center">
   <a href="https://github.com/sseedarla/Portfolio"><img src="https://img.shields.io/badge/Portfolio-sseedarla%2FPortfolio-0F766E?style=flat-square&logo=github&logoColor=white" alt="Portfolio" /></a>
